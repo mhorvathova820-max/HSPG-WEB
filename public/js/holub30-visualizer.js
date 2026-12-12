@@ -12,6 +12,8 @@ if (window.location.pathname === '/kalkulacka-svj') {
   svjPageNote.hidden = false;
   document.querySelector('.hero h1').textContent = 'Kalkulace pro bytové domy a SVJ.';
   document.title = 'HOLUB 360 — kalkulace pro SVJ';
+  document.querySelector('#reference-svj-link')?.setAttribute('href', '#address');
+  if (window.location.hash === '#address') document.querySelector('#address')?.focus();
 }
 
 let sceneController = null;
